@@ -1,0 +1,10 @@
+Performing system checks...
+
+
+You have 4 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth.
+Run 'python manage.py migrate' to apply them.
+February 15, 2024 - 11:25:37
+Django version 4.2.10, using settings 'StressDetection.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
